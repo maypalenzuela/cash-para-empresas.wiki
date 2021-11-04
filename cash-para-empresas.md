@@ -1,0 +1,1 @@
+[cash para empresas](https://www.prosegur.es/negocios-y-pymes/soluciones-efectivo/cash-today)
